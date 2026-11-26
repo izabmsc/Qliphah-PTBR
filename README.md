@@ -19,6 +19,24 @@ Patch experimental em português brasileiro para **Qliphah in Providence’s Sha
 
 Abra uma issue com uma foto da tela, o texto com problema, o capítulo ou local e a versão do jogo. - um print se possivel
 
+## SOBRE
+
+Tradução automática do russo para português, com ajustes pontuais de interface. Inclui 6.308 entradas traduzidas do arquivo de localização: menus, diálogos e legendas presentes nesse arquivo. Não houve revisão humana integral; nomes e frases podem conter erros.
+
+Imagens e vídeos não foram traduzidos. A v0.2 mantém as imagens originais do jogo. O início foi testado pela responsável pelo projeto sem problemas percebidos até aquele momento; a campanha completa ainda não foi validada.
+
+O arquivo do patch deve ficar em:
+
+atmosphere/contents/01008E20257E0000/romfs/aki/Content/Paks/aki-Switch_P.pak
+
+Compatibilidade
+
+Title ID: 01008E20257E0000.
+
+A extração usada informa versão 1.0.5; o mod russo indica atualização 196608. Compatibilidade completa entre versões ainda não foi confirmada.
+
+A v0.2 usa as fontes originais. Verifique acentos, ícones e textos cortados ao jogar.
+
 
 ## Créditos
 
