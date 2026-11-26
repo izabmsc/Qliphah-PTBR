@@ -20,10 +20,6 @@ Patch experimental em português brasileiro para **Qliphah in Providence’s Sha
 Abra uma issue com uma foto da tela, o texto com problema, o capítulo ou local e a versão do jogo. - um print se possivel
 
 
-## Download
-
-[Baixar a v0.2](downloads/Qliphah-PTBR-v0.2-somente-textos.zip)
-
 ## Créditos
 
 - **ReiKatari:** autor do mod russo de 15/10/2026, conforme as instruções do mod.
